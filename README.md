@@ -37,7 +37,7 @@ An end-to-end hybrid ETL pipeline built on Microsoft Azure that ingests flight, 
   * **Schema & Type Enforcement:** Applied `Select` and `Cast` transformations to standardize column names and cast `TicketCost` to numeric types.
   * **Data Enrichment & Filtering:** Used `Derived Column` expressions to standardize attributes (`Gender`, `Country`) and `Filter` transformations (`ageGreater25`) to enforce business rules.
   * **Upsert Handling:** Configured `Alter Row` policies to manage incremental inserts and updates into Silver sinks.
-  * ![Silver Mapping Data Flow](azure-hybrid-airline-etl-pipeline/images/silver_data_flow.jpg)
+  * ![Silver Mapping Data Flow](azure-hybrid-airline-etl-pipeline/images/silver_data_flow.png)
 
 ### 4. Gold Layer: Analytical Aggregations & Star Schema (`dataServing` Data Flow)
 * Joined `FactBookings` with `DimPassenger` (`PassengerJoin`) and computed business metrics (`TicketCost` aggregations by `Country` and `Airline`) for downstream reporting.
